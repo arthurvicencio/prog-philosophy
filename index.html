@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Glanceable Philosophy</title>
+    <style>
+        :root {
+            --text-color: #222;
+            --accent-color: #444;
+            --bg-color: #f9f9f9;
+            --max-width: 800px;
+        }
+
+        body {
+            font-family: "Inter", system-ui, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 1rem 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0 0 0.5rem;
+        }
+
+        header p {
+            color: var(--accent-color);
+            font-style: italic;
+            margin: 0;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .pillar {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            text-align: left;
+            transition: box-shadow 0.2s ease, transform 0.2s ease;
+        }
+
+        .pillar:hover {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .pillar h2 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+        }
+
+        .pillar p {
+            color: var(--accent-color);
+            margin-bottom: 0.75rem;
+        }
+
+        .pillar a {
+            text-decoration: none;
+            color: #0066cc;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            padding: 2rem 1rem 3rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>The Glanceable Philosophy</h1>
+        <p>A set of guiding ideas for writing readable, maintainable, and context-aware code through practical and
+            thoughtful design</p>
+    </header>
+
+    <!--
+        Design for Readability is about crafting code that prioritizes clarity and longevity. It values simplicity, consistency, and structure that invites understanding from others and your future self.
+
+        Decide with Pragmatism is about balancing ideals with reality. It recognizes that rules guide us, but judgment defines us, and that sometimes the most effective solution is the one that works best in context, not the one that’s the most pure.
+
+        Adapt to Context is about shaping your craft to fit the environment it lives in. It values harmony with the tools, conventions, and expectations of your ecosystem, so your work feels natural within its world.
+
+        How does that sound to you as a full set?
+    -->
+
+    <main>
+        <section class="pillar">
+            <h2>Design for Readibility</h2>
+            <p>is about writing so that others can see your intent as clearly as you do. It’s about favoring simplicity
+                over cleverness and structuring your code so it can endure beyond your own hands.</p>
+            <a href="readibility.html">Read more →</a>
+        </section>
+
+        <section class="pillar">
+            <h2>Decide with Pragmatism</h2>
+            <p>is about applying principles with perspective. It reminds us that rules exist to guide, not to govern,
+                and that good judgment often lies between purity and practicality.</p>
+            <a href="pragmatism.html">Read more →</a>
+        </section>
+
+        <section class="pillar">
+            <h2>Adapt to Context</h2>
+            <p>is about aligning your decisions with the environment your code lives in. Every system has its own
+                conventions and expectations. By working with those patterns instead of against them, you make your code
+                more natural, predictable, and easier for others to follow.</p>
+            <a href="context.html">Read more →</a>
+        </section>
+    </main>
+
+    <footer>
+        © 2025
+    </footer>
+</body>
+
+</html>
